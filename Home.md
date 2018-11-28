@@ -12,4 +12,11 @@ Since [QQ](https://im.qq.com) is a Chinese IM, zh-CN documents will be provided 
 - [uvicorn](https://www.uvicorn.org/)
 - [nginx](https://github.com/nginx/nginx)
 
-## [使用文档](https://github.com/Bluefissure/FFXIVBOT/wiki/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)
+## 文档
+
+- [使用文档](https://github.com/Bluefissure/FFXIVBOT/wiki/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)
+- [领养文档](https://github.com/Bluefissure/FFXIVBOT/wiki/%E9%A2%86%E5%85%BB%E6%96%87%E6%A1%A3)
+
+## Docs
+
+TODO
