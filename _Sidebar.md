@@ -1,0 +1,8 @@
+- Home
+- [使用文档](https://github.com/Bluefissure/FFXIVBOT/wiki/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3)
+  - [基本命令](https://github.com/Bluefissure/FFXIVBOT/wiki/%E5%9F%BA%E6%9C%AC%E5%91%BD%E4%BB%A4)
+  - 群控命令
+- 开发文档
+  - 环境配置
+  - 功能添加
+  - 生产部署
