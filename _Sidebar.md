@@ -5,6 +5,6 @@
 - [领养文档](https://github.com/Bluefissure/FFXIVBOT/wiki/%E9%A2%86%E5%85%BB%E6%96%87%E6%A1%A3)
 - [开发文档](https://github.com/Bluefissure/FFXIVBOT/wiki/%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
   - [环境配置](https://github.com/Bluefissure/FFXIVBOT/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
-  - 功能添加
-  - 生产部署
+  - [测试部署](https://github.com/Bluefissure/FFXIVBOT/wiki/%E6%B5%8B%E8%AF%95%E9%83%A8%E7%BD%B2)
+  - 功能逻辑
 
