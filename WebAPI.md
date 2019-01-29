@@ -121,9 +121,9 @@
 
 | response | rcode | msg                 | 说明                  |
 | -------- | ----- | ------------------- | --------------------- |
-| error    | 1003  | Boss {} not found | 未找到对应Boss  |
-| error | 1004 | Job {} not found | 未找到对应职业 |
-| error | 1005 | DPS parsing error: {} |DPS解析错误 |
+| error    | 1011  | Boss {} not found | 未找到对应Boss  |
+| error | 1012 | Job {} not found | 未找到对应职业 |
+| error | 1013 | DPS parsing error: {} |DPS解析错误 |
 
 请求成功返回值如下：
 
