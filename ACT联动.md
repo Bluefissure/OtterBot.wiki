@@ -2,7 +2,7 @@
 
 ## 配置URL
 
-1. 首先要先去某獭獭或獭獭类似的机器人私聊通过"/bot token +随便一串***不超过16个字符***"的命令申请token，例子如下：
+1. 首先要先去某獭獭或獭獭类似的机器人私聊通过"/bot token +随便一串不超过16个字符"的命令申请token，例子如下：
 
    ![img](https://img.nga.178.com/attachments/mon_201811/04/-7s28Q5-d0x3K6T1kSdr-2x.jpg)
 
