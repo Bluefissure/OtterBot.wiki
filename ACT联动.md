@@ -1,0 +1,41 @@
+獭獭支持了一些能够上报消息的ACT插件的上报事件，并且支持将消息转发到对应私聊/群聊。
+
+## 配置URL
+
+1. 首先要先去某獭獭或獭獭类似的机器人私聊通过"/bot token +随便一串***不超过16个字符***"的命令申请token，例子如下：
+
+   ![img](https://img.nga.178.com/attachments/mon_201811/04/-7s28Q5-d0x3K6T1kSdr-2x.jpg)
+
+2. URL处输入以下内容：
+
+   ```https://xn--v9x.net/api/?tracker=qq&bot_qq=bot_qq_id&qq=qq_id&token=bot_token```
+
+   其中的`bot_qq_id`, `qq_id`和`bot_token`分别替换成：
+
+   - `bot_qq_id`：机器人的QQ
+   - `qq_id`：你自己的QQ
+   - `bot_token`：刚才在机器人那里申请的token(不超过16个字符)
+
+3. 如果要推送到群里，需要群开启“獭のAPI”，命令为“/group api enable”，然后URL处为：
+
+   ```https://xn--v9x.net/api/?tracker=qq&bot_qq=bot_qq_id&qq=qq_id&token=bot_token&group=group_id```
+
+   其中的`group_id`替换成群号，其他参数与上文相同
+
+   PS: 为了避免打扰，只有群管理与群主能够将消息推送到群里
+
+   PSS: 上报的消息如果要艾特某人，可以在消息中加入"[CQ:at,qq=123456789]"，或"[CQ:at,qq=all]"艾特全体
+
+## 支持插件
+
+### ACTFate：FATE监控、排本提醒插件
+
+[项目地址](https://github.com/Bluefissure/ACTFate/)
+
+在Event Upload URL中输入上述URL，并勾选Active即可
+
+### Triggernometry：ACT触发器插件
+
+[项目Discord](https://discord.gg/6f9MY55)
+
+首先你需要根据ACT日志来新建一些触发器进行匹配，然后在触发事件中添加“上报到Discord聊天室”的事件，并将上报地址改为上述URL
