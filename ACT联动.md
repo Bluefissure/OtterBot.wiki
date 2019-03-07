@@ -49,4 +49,4 @@
 - 队员嗝屁：`被(.*)打倒了`
   - 发送消息：`${_event}`到獭獭的服务器
 
-发送的消息中可以使用`${_event}`变量表示匹配的事件，其他的变量可以通过在正则表达式中"[Named Capturing Groups](https://www.regular-expressions.info/named.html)"进行匹配，发送的消息中进行调用。
+发送的消息中可以使用`${_event}`变量表示匹配的事件，其他的变量可以通过在正则表达式中使用"[Named Capturing Groups](https://www.regular-expressions.info/named.html)"进行匹配，发送的消息中进行调用。
