@@ -50,3 +50,20 @@
   - 发送消息：`${_event}`到獭獭的服务器
 
 发送的消息中可以使用`${_event}`变量表示匹配的事件，其他的变量可以通过在正则表达式中使用"[Named Capturing Groups](https://www.regular-expressions.info/named.html)"进行匹配，发送的消息中进行调用。
+
+### 狩猎上报
+
+1. 在Triggernometry插件中导入[XML文件](https://gist.github.com/Bluefissure/37ae9917c0179ea29469678bba33f30a)
+
+2. 修改``初始化``触发器下面的`设置标量变量(world)字符串表达式的值`为你登陆时的主服务器（此变量会在每次跨界传送时更新，但是初始状态需要手动指定，否则会服务器变量可能有误）
+
+3. 修改`击杀狩猎怪`触发器的第三个动作`将JSON负载发送到端点`中的URL地址：`https://xn--v9x.net/api/?tracker=hunt&bot_qq=&qq=&group=&token=`，其中：
+
+   - `bot_qq`后面的等号后插入群内的獭獭机器人QQ账号
+   - `qq`后面的等号后插入自己的QQ账号
+   - `group`后面的等号后插入狩猎群组的群号
+   - `token`后面的等号后插入自己使用`/bot token balabala`命令从獭獭处设定的token
+
+   举例来讲，我的上报URL为`https://xn--v9x.net/api/?tracker=hunt&bot_qq=3299510002&qq=306401806&group=660557003&token=12345`
+
+4. 开启ACT的情况下重新登陆游戏，请确保默认的world和你登录时的服务器相同。或者可以通过跨界传送再传送回来的方式刷新world变量
