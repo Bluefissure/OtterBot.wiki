@@ -67,6 +67,6 @@
 
 ## What's more
 
-- IFTTT只是`IF This Then That`的简写，其中`Then`可以设定为獭獭上报的消息，但是`That`仍有很大一部分空间可以自定义。
+- IFTTT只是`IF This Then That`的简写，其中`This`可以设定为獭獭上报的消息，但是`That`仍有很大一部分空间可以自定义。
 - 比如，可以在獭獭上报雷马的相关消息后控制您家中的智能家居（指欧米茄），在雷马刷了之后就开启床头灯并自动开机登录，同时播放[LaHee](http://file.bluefissure.com/Music/LaHee.mp3)当作闹钟。
 - 目前推送系统仍在开发中，之后会提供根据个人进度个性化选择接收的推送类型（比如只接受雷马/S怪/Fate）等等。
