@@ -12,9 +12,9 @@
 
 3. 点击Document，得到你的`Webhooks`的Key：
 
-   ![](https://i.loli.net/2019/07/29/5d3ebbc56fcc234090.jpg)
-
    ![](https://i.loli.net/2019/07/29/5d3ebbc57053621495.jpg)
+
+   ![](https://i.loli.net/2019/07/29/5d3ebbc56fcc234090.jpg)
 
 4. 将key通过私聊獭獭进行认证，命令为`/ifttt token 上文的Key`，若此处记录错误则无法推送
 
