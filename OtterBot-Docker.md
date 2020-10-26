@@ -49,7 +49,7 @@ docker-compose up
 
 ## 数据初始化
 
-用以下命令进入 Docker 初始化数据：
+用以下命令进入 Docker ：
 
 ```bash
 docker exec -t -i ffxivbot-web /bin/bash
@@ -71,7 +71,7 @@ python manage.py createsuperuser
 
 ### 启动队列消费者
 
-用以下命令进入 Docker 初始化数据：
+用以下命令进入 Docker ：
 
 ```bash
 docker exec -t -i ffxivbot-web /bin/bash
