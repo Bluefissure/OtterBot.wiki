@@ -67,9 +67,7 @@ python manage.py loaddata db/*.json
 python manage.py createsuperuser
 ```
 
-之后 Ctrl+D 退出 Docker，并通过IP:8000端口访问即可
-
-### 启动队列消费者
+## 启动队列消费者
 
 用以下命令进入 Docker ：
 
@@ -84,4 +82,6 @@ nohup python /FFXIVBOT/ffxivbot/pika_rabbit.py 2>/dev/null &
 ```
 
 如果要多个消息队列的消费者，多运行几次上面的代码即可。
+
+之后 Ctrl+D 退出 Docker，并通过IP:8000端口访问即可。
 
