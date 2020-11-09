@@ -52,7 +52,7 @@ docker-compose up
 用以下命令进入 Docker ：
 
 ```bash
-docker exec -t -i ffxivbot-web /bin/bash
+docker exec -t -i otterbot-web /bin/bash
 ```
 
 部分数据（比如 Boss 名称、天气、服务器之类）被导出到了`db`文件夹内，需要导入数据库文件，运行以下命令导入数据：
@@ -72,7 +72,7 @@ python manage.py createsuperuser
 用以下命令进入 Docker ：
 
 ```bash
-docker exec -t -i ffxivbot-web /bin/bash
+docker exec -t -i otterbot-web /bin/bash
 ```
 
 运行以下命令启动一个消费者线程：
