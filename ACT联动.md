@@ -16,6 +16,8 @@
    - `qq_id`：你自己的QQ
    - `bot_token`：刚才在机器人那里申请的token(不超过16个字符)
 
+   如果不在 [https://xn--v9x.net](https://xn--v9x.net) 这个网站申请的机器人，需要替换`https://xn--v9x.net`为对应的域名。
+
 3. 如果要推送到群里，需要群开启“獭のAPI”，命令为“/group api enable”，然后URL处为：
 
    ```https://xn--v9x.net/api/?tracker=qq&bot_qq=bot_qq_id&qq=qq_id&token=bot_token&group=group_id```
