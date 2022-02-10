@@ -9,7 +9,6 @@
 - [领养文档](https://github.com/Bluefissure/FFXIVBOT/wiki/%E9%A2%86%E5%85%BB%E6%96%87%E6%A1%A3)
   - [Mirai](https://github.com/Bluefissure/OtterBot/wiki/Mirai)
   - [OICQ](https://github.com/Bluefissure/OtterBot/wiki/OICQ)
-  - [先驱獭](https://github.com/Bluefissure/OtterBot/wiki/%E5%85%88%E9%A9%B1%E7%8D%AD)
   - [Go-cqhttp](https://github.com/Bluefissure/OtterBot/wiki/Go-cqhttp)
 - [开发文档](https://github.com/Bluefissure/FFXIVBOT/wiki/%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
   - [环境配置](https://github.com/Bluefissure/FFXIVBOT/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)

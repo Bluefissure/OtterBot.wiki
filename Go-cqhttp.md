@@ -1,107 +1,95 @@
-# Go-cqhttp
+# cqhttp-go
 
-#### 1.先请自行下载[`go-cqhttp`](https://github.com/Mrs4s/go-cqhttp/releases)
+#### 1. 先请自行下载[`cqhttp-go`](https://github.com/Mrs4s/go-cqhttp/releases)
 
-#### 2.新建一个文件夹(以英文命名, eg. `tata`)，将`go-cqhttp.exe`放入其中并运行，使其自动生成框架相关文件和文件夹，然后关闭`go-cqhttp`，从网站上选择客户端为`Go-cqhttp`下载`config.hjson`
+#### 2. 新建一个文件夹(以英文命名, eg. `tata`)，将`go-cqhttp.exe`放入其中，从獭窝下载配置文件并放在同路径（客户端选择Go-cqhttp）
 
-也可根据注释及本文档编辑
+或根据注释及下文档建立`config.yml`（只需要在意带注释的字段，其余字段请不要更改）
 
-````json
-{
-	"uin": 0,
-	"password": "",
-	"encrypt_password": false,
-	"password_encrypted": "",
-	"enable_db": true,
-	"access_token": "",
-	"relogin": {
-		"enabled": true,
-		"relogin_delay": 3,
-		"max_relogin_times": 0
-	},
-	"_rate_limit": {
-		"enabled": false,
-		"frequency": 1,
-		"bucket_size": 1
-	},
-	"ignore_invalid_cqcode": false,
-	"force_fragmented": false,
-	"heartbeat_interval": 0,
-	"http_config": {
-		"enabled": false,
-		"host": "0.0.0.0",
-		"port": 3500,
-		"timeout": 0,
-		"post_urls": {}
-	},
-	"ws_config": {
-		"enabled": false,
-		"host": "0.0.0.0",
-		"port": 6700
-	},
-	"ws_reverse_servers": [
-		{
-			"enabled": true,
-			"reverse_url": "ws://xn--v9x.net/ws",
-			"reverse_api_url": "ws://xn--v9x.net/api",
-			"reverse_event_url": "ws://xn--v9x.net/event",
-			"reverse_reconnect_interval": 3000
-		}
-	],
-	"post_message_format": "string",
-	"use_sso_address": false,
-	"debug": false,
-	"log_level": "",
-	"web_ui": {
-		"enabled": true,
-		"host": "127.0.0.1",
-		"web_ui_port": 9999,
-		"web_input": false
-	}
-}
-````
+```yaml
+# go-cqhttp 默认配置文件
 
+account: # 账号相关
+  uin: 1233456 # 机器人的QQ账号
+  password: '' # 机器人的qq密码，密码为空时使用扫码登录（推荐）
+  encrypt: false
+  status: 0      # 在线状态 请参考 https://github.com/Mrs4s/go-cqhttp/blob/dev/docs/config.md#在线状态
+  relogin:
+    disabled: false
+    delay: 3
+    interval: 0
+    max-times: 0
+  use-sso-address: true
 
+heartbeat:
+  # 心跳频率, 单位秒
+  # -1 为关闭心跳
+  interval: 5
 
-| 字段                            | 说明                                                        |
-| --------------------------  | ----------------------------------------------------------- |
-| uin                             | 登录用QQ号                                                  |
-| password                        | 登录用密码                                                  |
-| access_token                    | 同CQHTTP的 `access_token`  用于身份验证（獭獭のtoken）      |
-| force_fragmented                 | 是否强制分片发送群长消息                                    |
-| heartbeat_interval               | 心跳间隔时间，单位秒。小于0则关闭心跳，等于0使用默认值(5秒) |
-| http_config                      | HTTP API配置                                                |
-| ws_config                      | Websocket API 配置                                          |
-| ws_reverse_servers              | 反向 Websocket API 配置                                     |
-| reverse_url                      | 獭窝のws地址（如`ws://bot.pencilss.top/ws`）                 |
-| reverse_api_url                | 獭窝のws-api地址（如`ws://bot.pencilss.top/api`,可留空）    |
-| reverse_reconnect_interval      | 獭窝のws-event地址（如`ws://bot.pencilss.top/event`,可留空） |
-| reverse_reconnect_interval |       ws重连间隔                                |
+message:
+  post-format: string
+  ignore-invalid-cqcode: false
+  force-fragment: false
+  fix-url: false
+  proxy-rewrite: ''
+  report-self-message: false
+  remove-reply-at: false
+  extra-reply-data: false
 
+output:
+  # 日志等级 trace,debug,info,warn,error
+  log-level: warn
+  # 是否启用 DEBUG
+  debug: false # 开启调试模式
 
->注1: 分片发送为原酷Q发送长消息的老方案, 发送速度更优/兼容性更好，但在有发言频率限制的群里，可能无法发送。关闭后将优先使用新方案, 能发送更长的消息, 但发送速度更慢，在部分老客户端将无法解析   
->注2：关闭心跳服务可能引起断线，请谨慎关闭    
->注3：缝合塔塔露请打开http功能，在`post_url`字段里按`{"http:tataru.aoba.vip......": ""}`填上相关链接。注意http_config的host与port不得被占用；且heartbeat_interval需要改成具体数值，防止报错。
+default-middlewares: &default
+  # 访问密钥, 即申请獭獭时的token
+  access-token: ''
+  filter: ''
+  rate-limit:
+    enabled: false
+    frequency: 1
+    bucket: 1
 
+servers:
+  - ws-reverse:
+      universal: ws://xn--v9x.net/ws
+      api: 
+      event: 
+      # 重连间隔 单位毫秒
+      reconnect-interval: 3000
+      middlewares:
+        <<: *default
 
+  # 可添加更多
+  #- ws-reverse:
+  #- ws:
+  #- http:
+  #- pprof:
 
-#### 3.保存后启动`go-cqhttp.exe`即可。  
+database:
+  leveldb:
+    enable: true
 
+```
 
+#### 3. 在该目录下打开cmd或powershell，运行`./go-cqhttp`即可。  
 
+### 注意事项
+> 1. 推荐使用扫码登录(即不填password字段)
+> 2. 当提示“上网环境异常”等字样时，删除目录下的`device.json`、`session.token`两文件，再尝试扫码登录
+> 3. 跟换服务器/迁移bot请带上`device.json`、`session.token`两文件
+> 4. 扫码登录时若看不清/看不全/看不见二维码，打开目录下`qrcode.png`，扫描即可
 
+### 事件过滤器
 
-### 关于`事件过滤器启动失败: open filter.json: The system cannot find the file specified.`报错
+关于`事件过滤器启动失败: open filter.json: The system cannot find the file specified.`报错
 
 一般不用管，若要启用事件过滤器，请看[相关文档](https://github.com/Mrs4s/go-cqhttp/blob/a417ff08818650cc101e612d82c61d58eef88713/docs/EventFilter.md)
 
+### 更改登录设备版本
 
-
-
-
-### 设备信息 `device.json`文件
-
-只需要关心 `protocol` 字段: 
+找到设备信息 `device.json`文件，更改`protocol`字段即可:
 
 | 值   | 类型  | 登录状态 | 限制                                           |
 | ---- | --------|----- | ---------------------------------------------- |
