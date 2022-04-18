@@ -65,6 +65,8 @@ python manage.py loaddata db/*.json
 python manage.py createsuperuser
 ```
 
+如果使用管理员登录网站出现 `User has no QQ user` 的问题，请前往 IP:8000/admin 界面登录，然后给管理员用户绑定一个QQ。
+
 ## 启动队列消费者
 
 用以下命令进入 Docker ：
