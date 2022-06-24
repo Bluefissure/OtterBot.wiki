@@ -93,7 +93,6 @@ default-character-set = utf8mb4
 - 创建虚拟环境：`python -m virtualenv venv-ffxivbot-39`
 - 进入虚拟环境：`.\venv-ffxivbot-39\Scripts\activate`
 - 现在你的命令行应该有一个 `(venv-ffxivbot-39)` 的前缀，以后在进行獭窝相关操作时都需要先进入虚拟环境，可自行研究创建包含上述指向脚本文件的内容快速启动獭窝
-- 用你安装的编辑器打开 `requirements.txt`，将 `pika` 那行的原依赖 `0.13.0` 改为 `1.2.1`，并将 `mysqlclient` `cryptography` 、 `opencv-python` 、`numpy`、 `wordcloud` 依赖的 `==` 改成 `>=`，同时打开 `FFXIV/routing.py` ， 删除代码中的 `.as_asgi()` 并保存
 - 安装依赖：`pip install -r requirements.txt`
 - 完成！请**阅读下列说明**，同时按 <https://github.com/Bluefissure/OtterBot/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE#%E9%A1%B9%E7%9B%AE%E9%85%8D%E7%BD%AE%E4%BF%AE%E6%94%B9> 继续配置操作
 
