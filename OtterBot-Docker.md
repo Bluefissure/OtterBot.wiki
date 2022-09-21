@@ -1,4 +1,4 @@
-[![Build Status](https://img.shields.io/docker/cloud/build/bluefissure/otterbot.svg)](https://hub.docker.com/r/bluefissure/otterbot) [![Downloads](https://img.shields.io/docker/pulls/bluefissure/otterbot.svg)](https://hub.docker.com/r/bluefissure/otterbot)  [![Size](https://img.shields.io/docker/image-size/bluefissure/otterbot)](https://hub.docker.com/r/bluefissure/otterbot)
+[![GitHub Workflow Status](https://img.shields.io/github/workflow/status/bluefissure/otterbot/Docker)](https://hub.docker.com/r/bluefissure/otterbot) [![Downloads](https://img.shields.io/docker/pulls/bluefissure/otterbot.svg)](https://hub.docker.com/r/bluefissure/otterbot)  [![Size](https://img.shields.io/docker/image-size/bluefissure/otterbot)](https://hub.docker.com/r/bluefissure/otterbot)
 
 ***该镜像由 Linux 内核构建，无法在 Windows 云服务器上安装 Docker 运行，只能在 Windows 物理机中构建。***
 
