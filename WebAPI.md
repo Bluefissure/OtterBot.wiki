@@ -337,7 +337,7 @@
             "friend_num": 100,
             "coolq_edition": "Mirai",
             "online": true,
-            "public": true,
+            "public": false,
             "autoinvite": false,
             "autofriend": false
         },
