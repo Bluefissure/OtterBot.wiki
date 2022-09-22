@@ -298,3 +298,68 @@
 | sigma | dict  | 西格玛零式通关数据 |
 | delta | dict | 德尔塔零式通关数据 |
 
+## 机器人列表
+
+
+### 请求参数
+
+请求的JSON格式如下：
+
+```json
+{
+  "request": "botlist",
+  "data": {
+  }
+}
+```
+
+### 返回格式
+
+错误返回值如下：
+
+| response | rcode | msg                 | 说明                  |
+| -------- | ----- | ------------------- | --------------------- |
+
+
+请求成功返回值如下：
+
+```json
+{
+    "response": "success",
+    "msg": "",
+    "rcode": "0",
+    "data": [
+        {
+            "name": "獭獭",
+            "user_id": "123****321",
+            "owner_id": "123****234",
+            "group_num": 100,
+            "friend_num": 100,
+            "coolq_edition": "Mirai",
+            "online": true,
+            "public": true,
+            "autoinvite": false,
+            "autofriend": false
+        },
+        ...
+    ]
+}
+
+```
+
+`data`中的参数说明如下：
+
+| 参数名 | 格式 | 说明               |
+| ------ | ---- | ------------------ |
+| name | str  | 机器人昵称 |
+| user_id | str | 机器人账号 |
+| owner_id    | str | 领养者账号       |
+| group_num    | int | 群数量       |
+| friend_num    | int | 好友数量       |
+| coolq_edition    | str | 客户端版本       |
+| online    | bool | 是否在线       |
+| public    | bool | 是否公开       |
+| autoinvite    | bool | 是否自动同意邀请       |
+| autofriend    | bool | 是否自动同意好友请求       |
+
+
