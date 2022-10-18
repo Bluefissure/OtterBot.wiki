@@ -1,3 +1,5 @@
+如果不搭建只可使用官方 API （需要将 `generate` 改为 `official_generate`，并且不支持提供 image）
+
 ## 搭建后端
 
 目前只测试了原版 API， webui 的 API 格式不一定兼容。
