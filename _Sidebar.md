@@ -4,6 +4,7 @@
   - [群聊命令](https://github.com/Bluefissure/OtterBot/wiki/%E7%BE%A4%E8%81%8A%E5%91%BD%E4%BB%A4)
   - [ACT联动](https://github.com/Bluefissure/FFXIVBOT/wiki/ACT%E8%81%94%E5%8A%A8)
   - [狩猎时钟](https://github.com/Bluefissure/FFXIVBOT/wiki/%E7%8B%A9%E7%8C%8E%E6%97%B6%E9%92%9F)
+  - [NovelAi](https://github.com/Bluefissure/OtterBot/wiki/NovelAI)
   - [IFTTT](https://github.com/Bluefissure/FFXIVBOT/wiki/IFTTT)
   - [Webhook](https://github.com/Bluefissure/FFXIVBOT/wiki/Webhook)
 - [领养文档](https://github.com/Bluefissure/FFXIVBOT/wiki/%E9%A2%86%E5%85%BB%E6%96%87%E6%A1%A3)
