@@ -51,7 +51,7 @@
 
 1. 窝主购买 NovelAI 官网付费计划，$25/mo，从网络请求中获取 Bearer token 填写到 `config.json` 中的 [`NOVELAI_BEARER`](https://github.com/Bluefissure/OtterBot/blob/1e86d30b7f7974ebf4f91ad2ee7b244b22000d74/ffxivbot/config_example.json#L21)
 1. （可选）领养者私聊领养的机器人 `/bot novelai group clear` 清空可用群
-1. 领养者私聊领养的机器人 `/bot novelai group 群号1,群号2,群号3` 设置可用群
+1. 领养者私聊领养的机器人 `/bot novelai group 群号1,群号2,群号3` 添加可用群
 
 ## 使用
 
