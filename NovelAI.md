@@ -1,8 +1,14 @@
-如果不搭建只可使用官方 API （需要将 `generate` 改为 `official_generate`，并且不支持提供 image）
+目前可以通过三种方式调用：（实际是两种
+
+- [自建 NovelAI 后端](#自建-NovelAI-后端)
+- [白嫖 NovelAI 官网 API](#NovelAI-API)
+  - 不支持 image2image，但是 text2image 的速度会比大部分自建快一些。
+- [自建 WebUI 后端](#自建-WebUI-后端)
+  - TODO
+
+# 自建 NovelAI 后端
 
 ## 搭建后端
-
-目前只测试了原版 API， webui 的 API 格式不一定兼容。
 
 ### Colab 白嫖
 
@@ -33,6 +39,30 @@
 - seed：随机种子（可选）
 - image：image2image（可选）
 
-## 碎碎念
+# NovelAI API
 
-显卡资源很贵，獭爹的獭的 API 不定时开启，随便玩玩差不多得了（x
+需要窝主购买 NovelAI 官网付费计划，$25/mo，从而实现 Unlimited Small & Normal Size Text to Image。
+
+## 使用
+
+```
+/novelai official_generate
+<prompt>
+<*negative>
+<*seed>
+```
+
+通过换行分割，其中参数：
+- prompt：炼图咒语
+- negative：负面词汇（可选）
+- seed：随机种子（可选）
+
+# 自建 WebUI 后端
+
+暂时未测试。
+
+考虑跟踪 https://github.com/koishijs/novelai-bot/issues/59 状态。
+
+# 碎碎念
+
+显卡资源很贵，自建的 API 不定时开启，随便玩玩差不多得了（x
