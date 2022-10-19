@@ -3,6 +3,7 @@
 - [自建 NovelAI 后端](#自建-NovelAI-后端)
 - [白嫖 NovelAI 官网 API](#NovelAI-API)
   - 不支持 image2image，但是 text2image 的速度会比大部分自建快一些。
+  - 负面词汇/反咒（negative prompt）长度限制为 225。
 - [自建 WebUI 后端](#自建-WebUI-后端)
   - TODO
 
@@ -41,7 +42,8 @@
 
 # NovelAI API
 
-需要窝主购买 NovelAI 官网付费计划，$25/mo，从而实现 Unlimited Small & Normal Size Text to Image。
+1. 窝主购买 NovelAI 官网付费计划，$25/mo，填写到 `config.json` 中。
+1. 领养者私聊领养的机器人 `/bot novelai group 群号1,群号2,群号3` 设置可用群。
 
 ## 使用
 
