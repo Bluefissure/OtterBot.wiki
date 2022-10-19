@@ -16,7 +16,8 @@
 1. 准备个 Google 账号，登录，访问 [Colab](https://colab.research.google.com/drive/1QWex3orO-RwxYL2l2E2Fh8KRenFIKTYn?usp=sharing)，依次执行步骤 1. 2. 5.
 2. 运行 5. 之后找到 log 中的 cloudflare 网址，复制下来。![quicker_b41e4134-bbce-4057-b5b6-2e4d6d00e9d9.png](https://vip2.loli.io/2022/10/18/DoAqZuiltzULbc2.png)
 3. 私聊领养的机器人 `/bot novelai api 复制的网址` 设置后端 API
-4. 私聊领养的机器人 `/bot novelai group 群号1,群号2,群号3` 设置可用群
+4. （可选）私聊领养的机器人 `/bot novelai group clear` 清空可用群
+5. 私聊领养的机器人 `/bot novelai group 群号1,群号2,群号3` 添加可用群
 
 ### 本地自建
 1. 参考 Colab 中的脚本自建。
@@ -44,8 +45,9 @@
 
 ## 配置
 
-1. 窝主购买 NovelAI 官网付费计划，$25/mo，从网络请求中获取 Bearer token 填写到 `config.json` 中的 [`NOVELAI_BEARER`](https://github.com/Bluefissure/OtterBot/blob/1e86d30b7f7974ebf4f91ad2ee7b244b22000d74/ffxivbot/config_example.json#L21)。
-1. 领养者私聊领养的机器人 `/bot novelai group 群号1,群号2,群号3` 设置可用群。
+1. 窝主购买 NovelAI 官网付费计划，$25/mo，从网络请求中获取 Bearer token 填写到 `config.json` 中的 [`NOVELAI_BEARER`](https://github.com/Bluefissure/OtterBot/blob/1e86d30b7f7974ebf4f91ad2ee7b244b22000d74/ffxivbot/config_example.json#L21)
+1. （可选）领养者私聊领养的机器人 `/bot novelai group clear` 清空可用群
+1. 领养者私聊领养的机器人 `/bot novelai group 群号1,群号2,群号3` 设置可用群
 
 ## 使用
 
