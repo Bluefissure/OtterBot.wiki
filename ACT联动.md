@@ -2,10 +2,7 @@
 
 ## 配置URL
 
-1. 首先要先去某獭獭或獭獭类似的机器人私聊通过"/bot token +随便一串不超过16个字符"的命令申请token，例子如下：
-
-   ![img](https://img.nga.178.com/attachments/mon_201811/04/-7s28Q5-d0x3K6T1kSdr-2x.jpg)
-
+1. 首先要先去某獭獭或獭獭类似的机器人私聊通过"/bot token +随便一串不超过16个字符"的命令申请token
 2. URL处输入以下内容：
 
    ```https://xn--v9x.net/api/?tracker=qq&bot_qq=bot_qq_id&qq=qq_id&token=bot_token```
@@ -26,7 +23,7 @@
 
    PS: 为了避免打扰，只有群管理与群主能够将消息推送到群里
 
-   PSS: 上报的消息如果要艾特某人，可以在消息中加入"[CQ:at,qq=123456789]"，或"[CQ:at,qq=all]"艾特全体
+   PSS: 上报的消息如果要艾特某人，可以在消息中加入"[CQ:at,qq=123456789]"，或"[CQ:at,qq=all]"艾特全体。如果不想在消息中艾特自己，请在 URL 最后加上 `&at=false`
 
 ## 支持插件
 
