@@ -2,7 +2,7 @@
 
 #### 1. 先请自行下载[`go-cqhttp`](https://github.com/Mrs4s/go-cqhttp/releases)
 
-#### 2. 新建一个文件夹(以英文命名, eg. `tata`)，将`go-cqhttp.exe`放入其中，从獭窝下载配置文件并放在同路径（客户端选择Go-cqhttp）
+#### 2. 新建一个文件夹(以英文命名, eg. `tata`)，将`go-cqhttp.exe`放入其中，从獭窝下载配置文件并放在同路径（客户端选择go-cqhttp）
 
 或根据注释及下文档建立`config.yml`（只需要在意带注释的字段，其余字段请不要更改）
 
